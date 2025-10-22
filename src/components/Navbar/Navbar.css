@@ -1,0 +1,71 @@
+* {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    background-color:#fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #9893fb;
+    cursor: pointer;
+}
+
+.logo span {
+    color: #000;
+}
+
+.navbar {
+    flex: 1;
+    margin-left: 2rem;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+
+.icon-button, .home-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    transition: color 0.2s ease;
+}
+
+.icon-button:hover, .home-button:hover {
+    color:#9893fb
+}
+
+.icon-button { /*contenedor del icono del carrito*/
+    position: relative;
+    display: inline-block;
+}
+
+.counter { /*contador del carrito*/
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    color: #fff;
+    background-color: #9893fb;
+}
