@@ -7,6 +7,7 @@ import { CartProvider } from './components/CartContext/CartContext'
 import Cart from './components/Cart/Cart'
 import { useState } from 'react'
 import Search from './components/Search/Search'
+import Footer from './components/Footer/Footer'
 
 
 function App() {
@@ -31,6 +32,7 @@ function App() {
               <Route path='/search' element = {<Search onSearch = {handleBuscar}/>}/>
             </Routes>
           </div>
+          <Footer/>
         </Router>
       </CartProvider>
     </>
