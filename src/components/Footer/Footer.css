@@ -1,12 +1,18 @@
-    #footer {
+    #footer{
+        background-color: #f9f9f9;
         max-width: 70vw;    
         padding: 5rem 4rem 3rem 4rem;
-        background-color: #f9f9f9;
-        display: flex;
         margin-top: 5rem;
+    }
+    
+    .footer-cols{
+        
+        display: flex;
+        
         justify-content: space-between;
         align-items: flex-start;
         flex-wrap: wrap;
+        border-bottom: 1px solid #374151;
         }
 
     .footer-col {
@@ -15,7 +21,7 @@
         }
 
     #footer h3 {
-        color: var(--light-color);
+        color: #000;
         margin-bottom: 20px;
         font-size: 1.2rem;
     }
@@ -25,20 +31,24 @@
         color: #000;
         padding: 8px 0;
         font-size: 0.9rem;
-        cursor: pointer;
         transition: color 0.3s ease;
     }
 
     #footer li:hover {
         color: #9893fb;
+        cursor: pointer;
     }
 
+    .social-icon:hover {
+        color: #9893fb;
+        cursor: pointer;
+    }
+    
     .copyright {
         width: 100%;
         text-align: center;
         padding-top: 20px;
         margin-top: 20px;
-        border-top: 1px solid #374151;
     }
 
     .copyright p {
@@ -47,21 +57,21 @@
     }
 
 
-.footer-icons {
+    .footer-icons {
 
-    background: none;
-    border: none;
-    cursor: pointer;
-    margin: 2rem;
-    font-size: 30px;
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    justify-content: space-evenly;
-    color: #333;
-    transition: color 0.2s ease;
-}
+        background: none;
+        border: none;
+        margin: 2rem;
+        font-size: 30px;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        justify-content: space-evenly;
+        color: #333;
+        transition: color 0.2s ease;
+    }
 
-.footer-icons:hover{
-    color:#9893fb
-}
+    i:hover {
+        color: #9893fb;
+        cursor:pointer;
+    }
